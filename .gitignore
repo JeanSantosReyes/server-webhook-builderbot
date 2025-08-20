@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Bloqueo de paquetes
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
